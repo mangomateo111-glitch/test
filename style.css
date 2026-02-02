@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 70%);
+}
+
+#kalkulator {
+    width: 480px;
+    border-radius: 25px;
+    background-color: hsl(0, 0%, 15%);
+}
+
+#display {
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    background-color: hsl(0, 0%, 20%);
+}
+
+button {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 25px;
+    font-size: 3rem;
+    color: white;
+    border: none;
+    background-color: hsl(0, 0%, 30%);
+    flex: 1 0 200;
+}
+.operatorTast {
+    background-color: hsl(35, 100%, 50%);
+}
+
+button:hover {
+    background-color: hsl(0, 0%, 35%)
+}
+.operatorTast:hover {
+    background-color: hsl(35, 100%, 55%);
+}
+
+button:active {
+    background-color: hsl(0, 0%, 40%)
+}
+
+.operatorTast:active {
+    background-color: hsl(35, 100%, 60%);
+}
+#tasterContainer {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
