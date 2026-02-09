@@ -1,18 +1,17 @@
 const display = document.getElementById("display");
 
 function adjustFontSize() {
-    // Create a temporary element to measure text width
     const measure = document.createElement('span');
     measure.style.visibility = 'hidden';
     measure.style.position = 'absolute';
     measure.style.whiteSpace = 'nowrap';
     measure.style.fontSize = '5rem';
     measure.style.fontFamily = getComputedStyle(display).fontFamily;
-    measure.textContent = display.value || '0';
+    measure.textContent = display.value;
     document.body.appendChild(measure);
     
-    // Get the actual width available in the display (minus padding)
-    const displayWidth = display.offsetWidth - 40; // 40px total padding (20px each side)
+    
+    const displayWidth = display.offsetWidth - 40;
     const textWidth = measure.offsetWidth;
     
     // Remove the measuring element
@@ -30,6 +29,9 @@ function adjustFontSize() {
 
 function appendToDisplay(input) {
     display.value += input;
+
+        
+
     adjustFontSize();
 }
 
